@@ -22,11 +22,11 @@ export default defineConfig({
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:title', content: siteTitle }],
     ['meta', { property: 'og:description', content: siteDescription }],
-    ['meta', { property: 'og:url', content: hostname }],
     ['meta', { property: 'og:image', content: `${hostname}/favicon.png` }],
     ['meta', { name: 'twitter:card', content: 'summary' }],
     ['meta', { name: 'twitter:title', content: siteTitle }],
     ['meta', { name: 'twitter:description', content: siteDescription }],
+    ['meta', { name: 'twitter:image', content: `${hostname}/favicon.png` }],
     ['script', {}, `
       (function() {
         function sendTracking(eventName) {
@@ -52,6 +52,15 @@ export default defineConfig({
       })();
     `],
   ],
+
+  transformHead({ pageData }) {
+    const path = pageData.relativePath === 'privacy-policy.md' ? '/privacy-policy' : '/'
+    const url = `${hostname}${path}`
+    return [
+      ['link', { rel: 'canonical', href: url }],
+      ['meta', { property: 'og:url', content: url }],
+    ]
+  },
 
   themeConfig: {
     logo: '/favicon.png',
