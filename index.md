@@ -5,7 +5,7 @@ title: Best Oopbuy Budget Spreadsheet 2026 | 2,500+ Affordable Finds with QC Pho
 <div class="oopbuy-page">
 <div class="sticky-offer" role="note">
 <span>🎁 New User Bonus: Claim your 20% Shipping Discount + $500 Coupon Bundle before ordering</span>
-<a class="text-button" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy">Claim Now &amp; Browse Store →</a>
+<a class="text-button" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="nofollow sponsored noopener noreferrer">Claim Now &amp; Browse Store →</a>
 </div>
 <section class="reference-hero">
 <p class="hero-count">OOPBUY SPREADSHEET · BUDGET FINDER</p>
@@ -17,7 +17,7 @@ title: Best Oopbuy Budget Spreadsheet 2026 | 2,500+ Affordable Finds with QC Pho
 <span class="status-chip">USD pricing · QC photos</span>
 </div>
 <div class="hero-actions">
-<a class="hero-action primary-action" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy">Sign Up &amp; Unlock Shipping Coupons →</a>
+<a class="hero-action primary-action" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="nofollow sponsored noopener noreferrer">Sign Up &amp; Unlock Shipping Coupons →</a>
 <a class="hero-action secondary-action" href="#how-to-order">⚡ How to Order · 30s</a>
 </div>
 </section>
@@ -29,25 +29,25 @@ title: Best Oopbuy Budget Spreadsheet 2026 | 2,500+ Affordable Finds with QC Pho
 </div>
 <div class="filter-row" aria-label="Budget shortcuts">
 <span class="filter-caption">Budget</span>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=all">All Prices</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-10">Under $10</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-20">Under $20</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-25">Under $25</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&price=under-30">Under $30</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=all&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer">All Prices</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-10&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer">Under $10</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-20&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer">Under $20</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-25&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer">Under $25</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-30&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer">Under $30</a>
 </div>
 <div class="filter-row" aria-label="Seasonal shortcuts">
 <span class="filter-caption">Season</span>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=hoodies&season=winter">Winter Hoodies</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=jackets&season=winter">Winter Jackets</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=tees&season=summer">Summer Tees</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=sneakers&season=summer">Summer Sneakers</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies&amp;season=winter&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=season" target="_blank" rel="nofollow sponsored noopener noreferrer">Winter Hoodies</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=jackets&amp;season=winter&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=season" target="_blank" rel="nofollow sponsored noopener noreferrer">Winter Jackets</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=tees&amp;season=summer&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=season" target="_blank" rel="nofollow sponsored noopener noreferrer">Summer Tees</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers&amp;season=summer&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=season" target="_blank" rel="nofollow sponsored noopener noreferrer">Summer Sneakers</a>
 </div>
 <div class="filter-row" aria-label="Category shortcuts">
 <span class="filter-caption">Category</span>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=sneakers&price=under-20">Budget Sneakers</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=hoodies">Hoodies</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=jackets">Jackets</a>
-<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&category=bags">Bags</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers&amp;price=under-20&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer">Budget Sneakers</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer">Hoodies</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=jackets&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer">Jackets</a>
+<a class="filter-pill" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=bags&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer">Bags</a>
 </div>
 </section>
 
@@ -56,14 +56,14 @@ title: Best Oopbuy Budget Spreadsheet 2026 | 2,500+ Affordable Finds with QC Pho
 <h2>Browse Oopbuy finds by budget and category</h2>
 <p class="section-intro">Start with a price range or category to open the matching external view. Prices, availability, and product records can change at the destination.</p>
 <div class="category-list">
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-10"><span>01</span><strong>Under $10</strong><small>Lowest-budget finds</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-20"><span>02</span><strong>Under $20</strong><small>Everyday value picks</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers&amp;price=under-20"><span>03</span><strong>👟 Budget Sneakers</strong><small>Under $20 footwear</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies"><span>04</span><strong>👕 Hoodies &amp; Sweaters</strong><small>Open hoodie data</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=tees,shorts&amp;season=summer"><span>05</span><strong>👕 Tees &amp; Shorts</strong><small>Summer casualwear data</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=jackets&amp;season=winter"><span>06</span><strong>🧥 Winter Jackets</strong><small>Cold-weather outerwear</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;category=bags&amp;platform=oopbuy"><span>07</span><strong>🎒 Bags &amp; Accessories</strong><small>Open bags and accessories</small><b>↗</b></a>
-<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy"><span>08</span><strong>All Finds</strong><small>Open the complete data view</small><b>↗</b></a>
+<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-10&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>01</span><strong>Under $10</strong><small>Lowest-budget finds</small><b>↗</b></a>
+<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-20&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>02</span><strong>Under $20</strong><small>Everyday value picks</small><b>↗</b></a>
+<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers&amp;price=under-20&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>03</span><strong>👟 Budget Sneakers</strong><small>Under $20 footwear</small><b>↗</b></a>
+<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>04</span><strong>👕 Hoodies &amp; Sweaters</strong><small>Open hoodie data</small><b>↗</b></a>
+<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=tees%2Cshorts&amp;season=summer&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=season" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>05</span><strong>👕 Tees &amp; Shorts</strong><small>Summer casualwear data</small><b>↗</b></a>
+<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=jackets&amp;season=winter&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=season" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>06</span><strong>🧥 Winter Jackets</strong><small>Cold-weather outerwear</small><b>↗</b></a>
+<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;category=bags&amp;platform=oopbuy&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>07</span><strong>🎒 Bags &amp; Accessories</strong><small>Open bags and accessories</small><b>↗</b></a>
+<a class="category-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=shortcut" target="_blank" rel="nofollow sponsored noopener noreferrer"><span>08</span><strong>All Finds</strong><small>Open the complete data view</small><b>↗</b></a>
 </div>
 </section>
 
@@ -72,18 +72,18 @@ title: Best Oopbuy Budget Spreadsheet 2026 | 2,500+ Affordable Finds with QC Pho
 <h2>Open a brand-filtered view</h2>
 <p class="section-intro">These buttons open external data views. Brand names are navigation labels only and do not imply authorization, authenticity, or endorsement.</p>
 <div class="brand-list">
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=nike">Nike</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=adidas">adidas</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=jordan">Jordan</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=amiri">AMIRI</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=burberry">Burberry</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=gucci">Gucci</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=prada">Prada</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=moncler">Moncler</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=stone-island">Stone Island</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=off-white">Off-White</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=louis-vuitton">Louis Vuitton</a>
-<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy&brand=chrome-hearts">Chrome Hearts</a>
+<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=nike&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Nike</a>
+<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=adidas&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">adidas</a>
+<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=jordan&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Jordan</a>
+<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=amiri&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">AMIRI</a>
+<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=burberry&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Burberry</a>
+<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=gucci&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Gucci</a>
+<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=prada&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Prada</a>
+<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=moncler&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Moncler</a>
+<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=stone-island&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Stone Island</a>
+<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=off-white&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Off-White</a>
+<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=louis-vuitton&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Louis Vuitton</a>
+<a class="brand-button cta-spreadsheet" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=chrome-hearts&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=brand" target="_blank" rel="nofollow sponsored noopener noreferrer">Chrome Hearts</a>
 </div>
 </section>
 
@@ -95,7 +95,7 @@ title: Best Oopbuy Budget Spreadsheet 2026 | 2,500+ Affordable Finds with QC Pho
 <div class="step-item"><span>02</span><div><h3>Review the current record</h3><p>Check the destination page for the current link, size information, price, availability, and any available QC material.</p></div></div>
 <div class="step-item"><span>03</span><div><h3>Confirm before checkout</h3><p>Sign in and complete purchasing only on the linked third-party destination. Confirm shipping, fees, and policies there.</p></div></div>
 </div>
-<a class="wide-cta" href="https://productsite-8wf.pages.dev/?view=styles&platform=oopbuy">Open Oopbuy Data View ↗</a>
+<a class="wide-cta" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=hero" target="_blank" rel="nofollow sponsored noopener noreferrer">Open Oopbuy Data View ↗</a>
 </section>
 
 <section class="empty-state content-section">
@@ -119,10 +119,15 @@ title: Best Oopbuy Budget Spreadsheet 2026 | 2,500+ Affordable Finds with QC Pho
 <li><strong>Reduce avoidable shipping volume.</strong> Where the destination offers it, consider removing shoe boxes, using vacuum packaging for suitable garments, or requesting a parcel rehearsal so the estimated freight is clearer.</li>
 <li><strong>Compare delivery options.</strong> Select a route that fits your destination, delivery time, tax treatment, and tracking needs. Confirm the final shipping charge, duties, and carrier terms before payment.</li>
 </ol>
-<h3>Frequently asked questions</h3>
-<p><strong>How often are the links reviewed?</strong><br />The directory is intended to be reviewed weekly so inactive links can be removed and useful budget categories can be refreshed. External price, stock, image, and shipping information can change at any time.</p>
-<p><strong>Does a low item price equal a low final cost?</strong><br />Not necessarily. International shipping, packaging, taxes, exchange rates, service fees, and minimum charges can change the delivered total. Compare the complete estimate rather than the item price alone.</p>
-<p><strong>Does this site sell the listed products?</strong><br />No. Oopbuy Spreadsheet Budget is an independent discovery and navigation resource. It does not process orders, payments, warehouse inspections, shipping, refunds, or after-sales support.</p>
+
+</section>
+
+<section class="faq-section content-section" aria-labelledby="faq-title">
+<p class="section-label">FAQ</p>
+<h2 id="faq-title">Oopbuy Spreadsheet Budget FAQ</h2>
+<details class="faq-item"><summary>How often are the external links reviewed?</summary><p>The directory is intended to be reviewed weekly, but external links, prices, stock, images, and shipping information can change at any time. Confirm current details on the destination page.</p></details>
+<details class="faq-item"><summary>Does the lowest item price equal the final delivered cost?</summary><p>Not necessarily. International shipping, packaging, taxes, exchange rates, service fees, and minimum charges may change the final total. Compare the complete estimate before payment.</p></details>
+<details class="faq-item"><summary>Does this website sell or fulfill the listed products?</summary><p>No. Oopbuy Spreadsheet Budget is an independent discovery and navigation resource. It does not process orders, payments, warehouse inspections, shipping, refunds, or after-sales support.</p></details>
 </section>
 
 <section class="content-section transparency-section">
@@ -136,5 +141,5 @@ title: Best Oopbuy Budget Spreadsheet 2026 | 2,500+ Affordable Finds with QC Pho
 <img src="/favicon.png" alt="Oopbuy Spreadsheet Budget logo" />
 <p>Oopbuy Spreadsheet Budget is an independent directory. External data belongs to its respective destination pages.</p>
 </section>
-<footer class="site-footer" aria-label="Oopbuy Spreadsheet Budget footer"><div class="footer-primary"><div class="footer-brand"><strong>Oopbuy Spreadsheet Budget</strong><p>Budget discovery routes for affordable categories, seasonal filters, and QC references.</p><a class="footer-cta" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy" rel="nofollow">Browse Oopbuy Finds →</a></div><div class="footer-column"><h2>Budget filters</h2><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-10" rel="nofollow">Under $10</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-20" rel="nofollow">Under $20</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers&amp;price=under-20" rel="nofollow">Budget Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies&amp;season=winter" rel="nofollow">Winter Hoodies</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=tees&amp;season=summer" rel="nofollow">Summer Tees</a></div><div class="footer-column"><h2>Browse &amp; help</h2><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy" rel="nofollow">All Finds</a><a href="#featured-brands">Brands</a><a href="#how-to-order">Order checks</a><a href="/privacy-policy/">Privacy Policy</a></div></div><div class="footer-brands"><h2>Oopbuy Spreadsheet brand routes</h2><div><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=nike" rel="nofollow">Nike</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=adidas" rel="nofollow">adidas</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=jordan" rel="nofollow">Jordan</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=moncler" rel="nofollow">Moncler</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=off-white" rel="nofollow">Off-White</a></div></div><div class="footer-disclaimer"><p><strong>Independent discovery resource.</strong> Oopbuy Spreadsheet Budget does not sell goods or process payments, orders, warehouse inspections, shipping, refunds, or after-sales support.</p><p><strong>Check the full cost.</strong> Item prices, QC availability, shipping, taxes, fees, and policies can change on the external destination.</p></div><div class="footer-bottom"><span>© 2026 Oopbuy Spreadsheet Budget</span><a href="/privacy-policy/">Privacy &amp; data choices</a></div></footer>
+<footer class="site-footer" aria-label="Oopbuy Spreadsheet Budget footer"><div class="footer-primary"><div class="footer-brand"><strong>Oopbuy Spreadsheet Budget</strong><p>Budget discovery routes for affordable categories, seasonal filters, and QC references.</p><a class="footer-cta" href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">Browse Oopbuy Finds →</a></div><div class="footer-column"><h2>Budget filters</h2><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-10&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">Under $10</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;price=under-20&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">Under $20</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=sneakers&amp;price=under-20&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">Budget Sneakers</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=hoodies&amp;season=winter&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">Winter Hoodies</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;category=tees&amp;season=summer&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">Summer Tees</a></div><div class="footer-column"><h2>Browse &amp; help</h2><a href="/">Home</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">All Finds</a><a href="#featured-brands">Brands</a><a href="#how-to-order">Order checks</a><a href="/privacy-policy/">Privacy Policy</a></div></div><div class="footer-brands"><h2>Oopbuy Spreadsheet brand routes</h2><div><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=nike&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">Nike</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=adidas&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">adidas</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=jordan&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">Jordan</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=moncler&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">Moncler</a><a href="https://productsite-8wf.pages.dev/?view=styles&amp;platform=oopbuy&amp;brand=off-white&amp;utm_source=oopbuy_qc&amp;utm_medium=referral&amp;utm_campaign=footer" target="_blank" rel="nofollow sponsored noopener noreferrer">Off-White</a></div></div><div class="footer-disclaimer"><p><strong>Independent discovery resource.</strong> Oopbuy Spreadsheet Budget does not sell goods or process payments, orders, warehouse inspections, shipping, refunds, or after-sales support.</p><p><strong>Check the full cost.</strong> Item prices, QC availability, shipping, taxes, fees, and policies can change on the external destination.</p></div><div class="footer-bottom"><span>© 2026 Oopbuy Spreadsheet Budget</span><a href="/privacy-policy/">Privacy &amp; data choices</a></div></footer>
 </div>

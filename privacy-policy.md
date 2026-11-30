@@ -1,5 +1,5 @@
 ---
-title: Oopbuy Spreadsheet Budget Privacy Policy
+title: Privacy Policy | Oopbuy Spreadsheet Budget
 description: Privacy Policy for the independent Oopbuy Spreadsheet budget and discovery directory.
 ---
 
