@@ -19,7 +19,7 @@ export default defineConfig({
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
     `],
-    ['meta', { name: 'google-site-verification', content: 'Q9JAXKb2FFit15DXAPuWtQqccOKWlb2w7NImYLu4x0s' }],
+    ['meta', { name: 'google-site-verification', content: 'VeJhb-HtWxx6dC_pQKif09DHW1L0ymxYZF4mT-4KxCg' }],
     ['link', { rel: 'icon', type: 'image/png', href: '/favicon.png' }],
     ['link', { rel: 'apple-touch-icon', href: '/favicon.png' }],
     ['meta', { property: 'og:type', content: 'website' }],
